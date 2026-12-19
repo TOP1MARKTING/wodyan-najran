@@ -1,0 +1,149 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تواصل معنا | وديان نجران</title>
+  <meta name="description" content="تواصل مع وديان نجران في العاشر من رمضان واطلب معاينة مجانية لمشروعك." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=logo4" />
+  <link rel="icon" href="assets/favicon.png" type="image/png" />
+</head>
+<body class="has-page-hero">
+  <div class="page-glow" aria-hidden="true"></div>
+  <div class="nav-backdrop" id="navBackdrop" hidden></div>
+
+  <header class="site-header" id="header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="وديان نجران — الرئيسية">
+        <img src="assets/logo.png" alt="شعار وديان نجران" class="brand-logo" width="78" height="70" />
+      </a>
+      <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">من نحن</a>
+        <a href="services.html">خدماتنا</a>
+        <a href="projects.html">مشاريعنا</a>
+        <a href="blog.html">المدونة</a>
+        <a href="contact.html" class="is-active nav-cta">تواصل معنا</a>
+      </nav>
+            <a class="header-phone" href="tel:+201003742246" aria-label="اتصل بنا الآن">
+        <span class="header-phone-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.4 21 3 13.6 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.3 1.1L6.6 10.8z"/></svg>
+        </span>
+        <span class="header-phone-copy">
+          <small>اتصل بنا الآن</small>
+          <strong>+20 10 0374 2246</strong>
+        </span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <section class="page-hero">
+      <div class="page-hero-media" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1423666639041-f56000c27a9a?auto=format&fit=crop&w=1600&q=80" alt="" />
+        <div class="page-hero-veil"></div>
+        <div class="page-hero-curve"></div>
+      </div>
+      <div class="page-hero-content">
+        <p class="eyebrow" style="color: var(--gold-soft)">تواصل معنا</p>
+        <h1>اطلب معاينة مجانية لمشروعك</h1>
+        <p>سيبك من القلق — ابعتلنا بياناتك وهنرجعلك في أقرب وقت.</p>
+      </div>
+    </section>
+
+    <section class="section contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="eyebrow">بيانات التواصل</p>
+          <h2>وديان نجران دائمًا قريبة منك</h2>
+          <p class="section-desc">مقرنا في العاشر من رمضان — وتقدر تتواصل واتساب أو عبر النموذج.</p>
+          <ul class="contact-list">
+            <li>
+              <span class="contact-label">مدير المكتب</span>
+              <span>م. حسام خليل</span>
+            </li>
+            <li>
+              <span class="contact-label">العنوان</span>
+              <span>العاشر من رمضان — الحي اليوناني — طريق أبو حماد</span>
+            </li>
+            <li>
+              <span class="contact-label">موبايل / واتساب</span>
+              <div class="social-links">
+                <a href="tel:+201003742246">+20 10 0374 2246</a>
+                <a href="https://wa.me/201003742246" target="_blank" rel="noopener noreferrer">واتساب</a>
+              </div>
+            </li>
+            <li>
+              <span class="contact-label">وسائل التواصل</span>
+              <div class="social-links">
+                <a href="#" aria-label="فيسبوك">فيسبوك</a>
+                <a href="#" aria-label="انستجرام">انستجرام</a>
+                <a href="#" aria-label="تيك توك">تيك توك</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">الاسم</label>
+            <input type="text" id="name" name="name" placeholder="اسمك بالكامل" required />
+          </div>
+          <div class="field">
+            <label for="phone">رقم التليفون</label>
+            <input type="tel" id="phone" name="phone" placeholder="01xxxxxxxxx" required />
+          </div>
+          <div class="field">
+            <label for="service">نوع الخدمة</label>
+            <select id="service" name="service" required>
+              <option value="" disabled selected>اختر الخدمة</option>
+              <option>التصميم</option>
+              <option>التنفيذ</option>
+              <option>الإشراف</option>
+              <option>التشطيبات</option>
+              <option>المقاولات العامة</option>
+              <option>التوريدات العمومية</option>
+              <option>التطوير العقاري</option>
+              <option>عرض سعر شامل</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">رسالتك</label>
+            <textarea id="message" name="message" rows="4" placeholder="اكتب تفاصيل مشروعك باختصار" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-gold btn-block">اطلب معاينة مجانية</button>
+          <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo-mark.png" alt="" width="44" height="44" />
+        <div>
+          <strong>وديان نجران</strong>
+          <span>WODYAN NAJRAN</span>
+        </div>
+      </div>
+      <nav class="footer-nav" aria-label="روابط سريعة">
+        <a href="about.html">من نحن</a>
+        <a href="services.html">خدماتنا</a>
+        <a href="projects.html">مشاريعنا</a>
+        <a href="blog.html">المدونة</a>
+        <a href="contact.html">تواصل معنا</a>
+      </nav>
+      <p class="footer-tagline">نبني بثقة... نشيد المستقبل</p><p class="footer-manager">مدير المكتب: م. حسام خليل</p>
+      <p class="footer-copy">© <span id="year"></span> وديان نجران. جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+  <script src="js/main.js?v=wa2"></script>
+</body>
+</html>
