@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css?v=logo4" />
+  <link rel="stylesheet" href="css/styles.css?v=phone2" />
   <link rel="icon" href="assets/favicon.png" type="image/png" />
 </head>
 <body class="home-page">
@@ -29,15 +29,16 @@
         <a href="contact.html" class="nav-cta">تواصل معنا</a>
       </nav>
 
-            <a class="header-phone" href="tel:+201003742246" aria-label="اتصل بنا الآن">
-        <span class="header-phone-icon" aria-hidden="true">
+            <div class="header-phone">
+        <a class="header-phone-icon" href="tel:+201003742246" aria-label="اتصل على +20 10 0374 2246">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.4 21 3 13.6 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.3 1.1L6.6 10.8z"/></svg>
-        </span>
+        </a>
         <span class="header-phone-copy">
           <small>اتصل بنا الآن</small>
-          <strong>+20 10 0374 2246</strong>
+          <a href="tel:+201003742246">+20 10 0374 2246</a>
+          <a href="tel:+201158980089">+20 11 5898 0089</a>
         </span>
-      </a>
+      </div>
 
       <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false" aria-controls="nav">
         <span></span><span></span><span></span>
@@ -155,34 +156,66 @@
           <div class="section-head">
             <p class="section-kicker" style="justify-content:flex-start">أعمالنا</p>
             <h2>مشاريعنا</h2>
-            <p class="section-desc">نماذج من فيلات وعمارات ومحلات وتشطيبات وواجهات.</p>
+            <p class="section-desc">مشاريع 1 و2 و3 و4 و5 و6 و7 من أعمال المكتب قيد التنفيذ.</p>
           </div>
           <a href="projects.html" class="btn btn-dark">عرض جميع المشاريع ←</a>
         </div>
 
         <div class="project-cards">
-          <a class="project-card" href="projects.html">
-            <img src="assets/photos/villa.jpg" alt="فيلا سكنية" />
-            <span class="project-tag">فيلا</span>
+          <a class="project-card" href="projects.html#project-1">
+            <img src="assets/photos/project-1/01-front.jpg" alt="مشروع 1 — عمارة سكنية تجارية" />
+            <span class="project-tag">قيد التنفيذ</span>
             <div class="project-card-info">
-              <h3>فيلا سكنية</h3>
-              <p>تصميم وتنفيذ وتشطيب كامل</p>
+              <h3>مشروع 1</h3>
+              <p>عمارة سكنية تجارية — هيكل وواجهة طوب</p>
             </div>
           </a>
-          <a class="project-card" href="projects.html">
-            <img src="assets/photos/building.jpg" alt="عمارة" />
-            <span class="project-tag">عمارة</span>
+          <a class="project-card" href="projects.html#project-2">
+            <img src="assets/photos/project-2/01-site.jpg" alt="مشروع 2 — أساسات خرسانية" />
+            <span class="project-tag">قيد التنفيذ</span>
             <div class="project-card-info">
-              <h3>عمارة سكنية</h3>
-              <p>هيكل خرساني وتشطيب واجهات</p>
+              <h3>مشروع 2</h3>
+              <p>أساسات خرسانية — قواعد وسملات وكمرات</p>
             </div>
           </a>
-          <a class="project-card" href="projects.html">
-            <img src="assets/photos/commercial.jpg" alt="محل تجاري" />
-            <span class="project-tag">تجاري</span>
+          <a class="project-card" href="projects.html#project-3">
+            <img src="assets/photos/project-3/01-facade.jpg" alt="مشروع 3 — عمارة سكنية" />
+            <span class="project-tag">قيد التنفيذ</span>
             <div class="project-card-info">
-              <h3>محل تجاري</h3>
-              <p>تجهيز وتشطيب واجهة ومحل</p>
+              <h3>مشروع 3</h3>
+              <p>عمارة سكنية — لبشة وهيكل وواجهة طوب</p>
+            </div>
+          </a>
+          <a class="project-card" href="projects.html#project-4">
+            <img src="assets/photos/project-4/01-site.jpg" alt="مشروع 4 — لبشة وهيكل خرساني" />
+            <span class="project-tag">قيد التنفيذ</span>
+            <div class="project-card-info">
+              <h3>مشروع 4</h3>
+              <p>لبشة وهيكل — أعمدة وشدات سقف وسلم</p>
+            </div>
+          </a>
+          <a class="project-card" href="projects.html#project-5">
+            <img src="assets/photos/project-5/01-site.jpg" alt="مشروع 5 — عمارة متعددة الأدوار" />
+            <span class="project-tag">قيد التنفيذ</span>
+            <div class="project-card-info">
+              <h3>مشروع 5</h3>
+              <p>عمارة متعددة الأدوار — هيكل وواجهة طوب</p>
+            </div>
+          </a>
+          <a class="project-card" href="projects.html#project-6">
+            <img src="assets/photos/project-6/01-site.jpg" alt="مشروع 6 — عمارة متعددة الأدوار" />
+            <span class="project-tag">قيد التنفيذ</span>
+            <div class="project-card-info">
+              <h3>مشروع 6</h3>
+              <p>عمارة متعددة الأدوار — هيكل وشرفات منحنية</p>
+            </div>
+          </a>
+          <a class="project-card" href="projects.html#project-7">
+            <img src="assets/photos/project-7/01-front.jpg" alt="مشروع 7 — عمارة متعددة الأدوار" />
+            <span class="project-tag">قيد التنفيذ</span>
+            <div class="project-card-info">
+              <h3>مشروع 7</h3>
+              <p>عمارة متعددة الأدوار — واجهة طوب وشرفات منحنية</p>
             </div>
           </a>
         </div>
@@ -208,10 +241,15 @@
       </nav>
       <p class="footer-tagline">نبني بثقة... نشيد المستقبل</p>
       <p class="footer-manager">مدير المكتب: م. حسام خليل</p>
+      <p class="footer-phones">
+        <a href="tel:+201003742246">+20 10 0374 2246</a>
+        <a href="tel:+201158980089">+20 11 5898 0089</a>
+      </p>
       <p class="footer-copy">© <span id="year"></span> وديان نجران. جميع الحقوق محفوظة.</p>
+      <p class="footer-credit">صورة المحل: <a href="https://commons.wikimedia.org/wiki/File:FIX_HUB.jpg">Chaai898</a> عبر ويكيميديا كومنز، رخصة CC BY-SA 4.0</p>
     </div>
   </footer>
 
-  <script src="js/main.js?v=wa2"></script>
+  <script src="js/main.js?v=phone2"></script>
 </body>
 </html>

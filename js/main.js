@@ -24,6 +24,7 @@
         <div class="cta-bar-actions">
           <a class="btn btn-wa" href="https://wa.me/201003742246" target="_blank" rel="noopener noreferrer">تواصل عبر واتساب</a>
           <a class="btn btn-gold" href="tel:+201003742246">+20 10 0374 2246</a>
+          <a class="btn btn-gold" href="tel:+201158980089">+20 11 5898 0089</a>
           <a class="btn btn-ghost" href="${prefix}contact.html">اطلب معاينة</a>
         </div>
       </div>`;
@@ -100,8 +101,25 @@
 
   if (testimonials.length && dots.length) startTestimonialLoop();
 
+  document.querySelectorAll("[data-gallery]").forEach((gallery) => {
+    const main = gallery.querySelector("[data-gallery-main]");
+    const buttons = [...gallery.querySelectorAll(".project-thumbs button")];
+    if (!main || !buttons.length) return;
+
+    buttons.forEach((button) => {
+      button.addEventListener("click", () => {
+        const src = button.dataset.src;
+        const alt = button.dataset.alt || main.alt;
+        if (!src) return;
+        main.src = src;
+        main.alt = alt;
+        buttons.forEach((item) => item.classList.toggle("is-active", item === button));
+      });
+    });
+  });
+
   const revealTargets = document.querySelectorAll(
-    ".about-grid, .service-item, .why-item, .project-item, .contact-grid > *, .preview-card, .blog-card, .testimonials-grid .testimonial"
+    ".about-grid, .service-item, .why-item, .project-item, .project-feature, .contact-grid > *, .preview-card, .blog-card, .testimonials-grid .testimonial"
   );
   revealTargets.forEach((el) => el.classList.add("reveal"));
 

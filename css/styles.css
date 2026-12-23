@@ -177,11 +177,15 @@ button, input, select, textarea { font: inherit; }
   color: var(--gold-soft);
 }
 
-.header-phone-copy strong {
-  font-size: 0.9rem;
+.header-phone-copy a {
+  color: #fff;
+  font-size: 0.78rem;
   font-weight: 800;
   letter-spacing: 0.01em;
+  white-space: nowrap;
 }
+
+.header-phone-copy a:hover { color: var(--gold-soft); }
 
 .menu-toggle {
   display: none;
@@ -667,6 +671,112 @@ button, input, select, textarea { font: inherit; }
 .project-info h3 { margin: 0 0 0.2rem; }
 .project-info p { margin: 0; color: var(--muted); }
 
+.project-feature {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 0;
+  background: #fff;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  margin-bottom: 2.2rem;
+}
+
+.project-feature-gallery {
+  background: #141414;
+  display: grid;
+  grid-template-rows: 1fr auto;
+}
+
+.project-feature-main {
+  min-height: 420px;
+  display: grid;
+  place-items: center;
+  background: #111;
+}
+
+.project-feature-main img {
+  width: 100%;
+  height: 100%;
+  max-height: 560px;
+  object-fit: contain;
+}
+
+.project-thumbs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(5.4rem, 1fr));
+  gap: 0.45rem;
+  padding: 0.55rem;
+  background: #1b1b1b;
+}
+
+.project-thumbs button {
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 0.65rem;
+  overflow: hidden;
+  background: #111;
+  cursor: pointer;
+}
+
+.project-thumbs button.is-active {
+  border-color: var(--gold);
+}
+
+.project-thumbs img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.project-feature-copy {
+  padding: 1.6rem 1.45rem 1.5rem;
+  display: grid;
+  align-content: center;
+  gap: 0.7rem;
+}
+
+.project-status {
+  width: fit-content;
+  padding: 0.22rem 0.7rem;
+  border-radius: 999px;
+  background: rgba(197, 160, 89, 0.16);
+  color: var(--gold-deep);
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.project-feature-copy h3 {
+  margin: 0;
+  font-size: 1.55rem;
+}
+
+.project-feature-copy p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.project-facts {
+  list-style: none;
+  margin: 0.35rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.project-facts li {
+  padding: 0.7rem 0.85rem;
+  border-radius: 0.8rem;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  font-weight: 700;
+}
+
+.projects-block-title {
+  margin: 0 0 1rem;
+  font-size: 1.2rem;
+}
+
 .blog-card-media { aspect-ratio: 16/10; overflow: hidden; }
 .blog-card-media img { width: 100%; height: 100%; object-fit: cover; }
 .blog-card-body { padding: 1.1rem 1.15rem 1.25rem; display: grid; gap: 0.45rem; }
@@ -820,7 +930,19 @@ button, input, select, textarea { font: inherit; }
 .footer-nav a { font-weight: 700; color: rgba(255,255,255,0.72); }
 .footer-tagline { margin: 0; color: var(--gold-soft); font-weight: 700; }
 .footer-manager { margin: 0; font-weight: 700; color: rgba(255,255,255,0.7); }
+.footer-phones {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.35rem 1rem;
+  font-weight: 800;
+}
+.footer-phones a { color: #fff; direction: ltr; }
+.footer-phones a:hover { color: var(--gold-soft); }
 .footer-copy { margin: 0; font-size: 0.86rem; color: rgba(255,255,255,0.45); }
+.footer-credit { margin: 0; font-size: 0.75rem; color: rgba(255,255,255,0.42); }
+.footer-credit a { color: rgba(255,255,255,0.62); text-decoration: underline; }
 
 .whatsapp-float {
   position: fixed;
@@ -898,6 +1020,8 @@ button, input, select, textarea { font: inherit; }
     grid-template-columns: 1fr 1fr;
   }
   .why-grid { grid-template-columns: 1fr 1fr; }
+  .project-feature { grid-template-columns: 1fr; }
+  .project-feature-main { min-height: 360px; }
 }
 
 @media (max-width: 720px) {
@@ -909,6 +1033,10 @@ button, input, select, textarea { font: inherit; }
   .blog-grid, .testimonials-grid, .preview-grid, .about-grid, .contact-grid {
     grid-template-columns: 1fr;
   }
+  .project-feature-main { min-height: 280px; }
+  .project-thumbs { grid-template-columns: repeat(3, 1fr); }
+  .project-feature-copy { padding: 1.2rem 1.05rem 1.25rem; }
+  .project-feature-copy h3 { font-size: 1.3rem; }
   .projects-head { flex-direction: column; align-items: stretch; }
   .cta-bar-inner { flex-direction: column; align-items: stretch; text-align: center; }
   .cta-bar-actions { justify-content: center; }
