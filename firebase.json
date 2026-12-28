@@ -1,0 +1,24 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "storage": {
+    "rules": "storage.rules"
+  },
+  "hosting": {
+    "site": "wodyan-najran",
+    "public": "public",
+    "redirects": [
+      {
+        "source": "/",
+        "destination": "https://wodyannajran.com/",
+        "type": 301
+      },
+      {
+        "source": "/:path*",
+        "destination": "https://wodyannajran.com/:path*",
+        "type": 301
+      }
+    ]
+  }
+}

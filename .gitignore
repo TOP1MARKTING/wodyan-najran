@@ -5,3 +5,9 @@ __pycache__/
 *.pyc
 .env
 .env.*
+data/firebase-service-account.json
+data/admin.json
+node_modules/
+.firebase/
+.wrangler/
+public/

@@ -1,0 +1,26 @@
+{
+  "name": "wodyan-najran",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "build": "node tools/export-content.js && node tools/build-service-pages.js && node tools/prepare-public.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TOP1MARKTING/wodyan-najran.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/TOP1MARKTING/wodyan-najran/issues"
+  },
+  "homepage": "https://github.com/TOP1MARKTING/wodyan-najran#readme",
+  "dependencies": {
+    "firebase-admin": "^14.7.0",
+    "sharp": "^0.35.6"
+  }
+}
