@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لوحة الإدارة | وديان نجران</title>
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/admin.css?v=blog1" />
+  <link rel="icon" href="assets/favicon.png" type="image/png" />
+</head>
+<body class="admin-body">
+  <section class="login-screen" id="loginView">
+    <div class="login-visual" aria-hidden="true">
+      <img src="assets/photos/facade.jpg" alt="" />
+      <div class="login-visual-copy">
+        <p>وديان نجران</p>
+        <h2>إدارة المحتوى من مكان واحد</h2>
+        <span>إدارة مشاريع المكتب من مكان واحد.</span>
+      </div>
+    </div>
+    <div class="login-card">
+      <img src="assets/logo.png" alt="وديان نجران" />
+      <p class="kicker">لوحة الإدارة</p>
+      <h1>أهلاً بعودتك</h1>
+      <p>ادخل ببريد المدير عشان تضيف مشروع.</p>
+      <form id="loginForm">
+        <label>البريد الإلكتروني<input name="username" type="email" autocomplete="username" placeholder="hossam@admin.com" required /></label>
+        <label>كلمة المرور<input name="password" type="password" autocomplete="current-password" required /></label>
+        <button type="submit">دخول اللوحة</button>
+        <p class="note" id="loginNote" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <div class="app" id="dashView" hidden>
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <img src="assets/logo.png" alt="" />
+        <div>
+          <strong>وديان نجران</strong>
+          <span>لوحة الإدارة</span>
+        </div>
+      </div>
+      <nav class="side-nav" aria-label="أقسام الإدارة">
+        <button type="button" class="is-active" data-view="overview">نظرة عامة</button>
+        <button type="button" data-view="projects">المشاريع</button>
+        <button type="button" data-view="blog">المدونة</button>
+      </nav>
+      <div class="sidebar-foot">
+        <a href="/">عرض الموقع</a>
+        <button type="button" id="logoutBtn">خروج</button>
+      </div>
+    </aside>
+
+    <div class="workspace">
+      <header class="workspace-head">
+        <div>
+          <p class="kicker" id="viewKicker">لوحة الإدارة</p>
+          <h1 id="viewTitle">نظرة عامة</h1>
+        </div>
+        <p class="workspace-user">م. حسام خليل</p>
+      </header>
+
+      <section class="view" data-panel="overview">
+        <div class="stats">
+          <article class="stat-card">
+            <span>المشاريع</span>
+            <strong id="statProjects">0</strong>
+          </article>
+          <article class="stat-card">
+            <span>المقالات المنشورة</span>
+            <strong id="statPosts">0</strong>
+          </article>
+        </div>
+        <div class="dash-grid">
+          <section class="panel">
+            <div class="panel-head">
+              <h2>المشاريع الحالية</h2>
+              <button type="button" class="text-btn" data-view="projects">إضافة مشروع</button>
+            </div>
+            <ul class="admin-list" id="projectList"></ul>
+          </section>
+        </div>
+      </section>
+
+      <section class="view" data-panel="projects" hidden>
+        <form class="panel" id="projectForm">
+          <div class="panel-head">
+            <div>
+              <p class="kicker">محتوى جديد</p>
+              <h2>إضافة مشروع</h2>
+            </div>
+          </div>
+          <div class="form-grid">
+            <label>اسم المشروع<input name="title" placeholder="مشروع 8" required /></label>
+          </div>
+          <label>سطر مختصر للكارت<input name="cardSummary" placeholder="عمارة سكنية — هيكل وواجهة طوب" required /></label>
+          <label>وصف المشروع<textarea name="summary" rows="3" required></textarea></label>
+          <label>نقاط التنفيذ <small>كل نقطة في سطر</small><textarea name="facts" rows="4" placeholder="هيكل خرساني&#10;واجهة طوب"></textarea></label>
+          <label class="file-field">صور المشروع<input id="projectImages" name="images" type="file" accept="image/jpeg,image/png,image/webp" multiple required /></label>
+          <button type="submit">حفظ المشروع</button>
+          <p class="note" id="projectNote" role="status"></p>
+        </form>
+      </section>
+
+      <section class="view" data-panel="blog" hidden>
+        <section class="panel">
+          <div class="panel-head">
+            <div>
+              <p class="kicker">المحتوى وتهيئة محركات البحث</p>
+              <h2>مقالات المدونة</h2>
+            </div>
+            <button type="button" class="dark-btn" id="newPostBtn">مقال جديد</button>
+          </div>
+          <p class="muted-copy">اكتب مقالات مفيدة، جهّز بيانات SEO، واحفظها كمسودة أو انشرها على الموقع.</p>
+          <ul class="admin-list post-list" id="postList"><li>جاري تحميل المقالات...</li></ul>
+          <p class="note" id="postListNote" role="status"></p>
+        </section>
+      </section>
+
+      <section class="view" data-panel="blog-editor" hidden>
+        <form class="panel post-form" id="postForm">
+          <div class="panel-head">
+            <div>
+              <p class="kicker">المدونة و SEO</p>
+              <h2 id="postFormTitle">مقال جديد</h2>
+            </div>
+            <button type="button" class="ghost-btn" id="cancelPostBtn">العودة للمقالات</button>
+          </div>
+          <input type="hidden" name="postId" />
+
+          <fieldset class="editor-section">
+            <legend>أساسيات المقال</legend>
+            <div class="form-grid">
+              <label>العنوان (عربي)<input name="title" maxlength="120" required /></label>
+              <label>العنوان (English)<input name="titleEn" maxlength="120" /></label>
+              <label>Slug <small>بالإنجليزية — جزء من رابط المقال.</small><input name="slug" dir="ltr" pattern="[a-z0-9]+(?:-[a-z0-9]+)*" placeholder="construction-tips" required /></label>
+              <label>التصنيف<input name="category" list="postCategories" placeholder="مقاولات" required /><datalist id="postCategories"><option value="مقاولات"><option value="التصميم"><option value="التشطيبات"><option value="التطوير العقاري"></datalist></label>
+              <label>المقتطف (عربي)<textarea name="excerpt" rows="3" maxlength="240" required></textarea></label>
+              <label>المقتطف (English)<textarea name="excerptEn" rows="3" maxlength="240"></textarea></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="editor-section">
+            <legend>محتوى المقال (HTML)</legend>
+            <label>المحتوى (عربي)<small>استخدم عناوين H2 و H3 لتقسيم المقال. الصق أو اكتب HTML آمنًا.</small></label>
+            <div class="editor-toolbar" data-toolbar="ar">
+              <button type="button" data-command="formatBlock" data-value="h2">عنوان H2</button>
+              <button type="button" data-command="formatBlock" data-value="h3">عنوان H3</button>
+              <button type="button" data-command="formatBlock" data-value="p">فقرة</button>
+              <button type="button" data-command="bold">عريض</button>
+              <button type="button" data-action="external-link" data-language="ar">إدراج رابط خارجي</button>
+              <button type="button" data-action="internal-link" data-language="ar">رابط لقسم</button>
+              <button type="button" data-action="preview" data-language="ar">معاينة</button>
+            </div>
+            <div class="post-editor" id="postBodyEditor" contenteditable="true" aria-label="محتوى المقال باللغة العربية"></div>
+            <div class="post-preview" id="postBodyPreview" hidden></div>
+            <div class="editor-insert-row">
+              <label class="file-field">صور داخل المقال<input id="postInlineImages" type="file" accept="image/jpeg,image/png,image/webp" multiple /></label>
+              <button type="button" class="ghost-btn" data-action="insert-images" data-language="ar">إدراج الصور في موضع المؤشر</button>
+              <button type="button" class="ghost-btn" data-action="append-images" data-language="ar">إدراج الصور في النهاية</button>
+            </div>
+            <div class="form-grid image-caption-fields">
+              <label>وصف الصور (Alt)<input id="postInlineAlt" /></label>
+              <label>تعليق تحت الصور <small>اختياري</small><input id="postInlineCaption" /></label>
+            </div>
+            <div class="form-grid link-tool" data-link-tool="ar" hidden>
+              <label>نص الرابط<input data-link-text /></label>
+              <label>الرابط (URL)<input data-link-url dir="ltr" placeholder="https://example.com" /></label>
+              <button type="button" class="ghost-btn" data-action="apply-link" data-language="ar">إدراج الرابط</button>
+            </div>
+            <div class="form-grid internal-tool" data-internal-tool="ar" hidden>
+              <label>نص الرابط<input data-internal-text /></label>
+              <label>القسم المستهدف<select data-heading-target><option value="">أضف عناوين H2/H3 أولاً</option></select></label>
+              <button type="button" class="ghost-btn" data-action="apply-internal" data-language="ar">إدراج رابط القسم</button>
+            </div>
+          </fieldset>
+
+          <fieldset class="editor-section">
+            <legend>النسخة الإنجليزية — اختيارية</legend>
+            <label>المحتوى (English) — HTML<small>تظهر للزائر عند اختيار EN. اتركها فارغة لو مش محتاجها.</small></label>
+            <div class="editor-toolbar" data-toolbar="en">
+              <button type="button" data-command="formatBlock" data-value="h2">Heading H2</button>
+              <button type="button" data-command="formatBlock" data-value="h3">Heading H3</button>
+              <button type="button" data-command="formatBlock" data-value="p">Paragraph</button>
+              <button type="button" data-command="bold">Bold</button>
+              <button type="button" data-action="external-link" data-language="en">External link</button>
+              <button type="button" data-action="internal-link" data-language="en">Section link</button>
+              <button type="button" data-action="preview" data-language="en">Preview</button>
+            </div>
+            <div class="post-editor post-editor--ltr" id="postBodyEditorEn" contenteditable="true" aria-label="Article content in English" dir="ltr"></div>
+            <div class="post-preview post-preview--ltr" id="postBodyPreviewEn" dir="ltr" hidden></div>
+            <div class="editor-insert-row">
+              <label class="file-field">Inline images<input id="postInlineImagesEn" type="file" accept="image/jpeg,image/png,image/webp" multiple /></label>
+              <button type="button" class="ghost-btn" data-action="insert-images" data-language="en">Insert at cursor</button>
+              <button type="button" class="ghost-btn" data-action="append-images" data-language="en">Insert at end</button>
+            </div>
+            <div class="form-grid image-caption-fields">
+              <label>Image alt text<input id="postInlineAltEn" /></label>
+              <label>Image caption <small>Optional</small><input id="postInlineCaptionEn" /></label>
+            </div>
+            <div class="form-grid link-tool" data-link-tool="en" hidden>
+              <label>Link text<input data-link-text /></label>
+              <label>URL<input data-link-url dir="ltr" placeholder="https://example.com" /></label>
+              <button type="button" class="ghost-btn" data-action="apply-link" data-language="en">Insert link</button>
+            </div>
+            <div class="form-grid internal-tool" data-internal-tool="en" hidden>
+              <label>Link text<input data-internal-text /></label>
+              <label>Target section<select data-heading-target><option value="">Add H2/H3 headings first</option></select></label>
+              <button type="button" class="ghost-btn" data-action="apply-internal" data-language="en">Insert section link</button>
+            </div>
+          </fieldset>
+
+          <fieldset class="editor-section">
+            <legend>التصنيف والنشر</legend>
+            <div class="form-grid">
+              <label>الكاتب<input name="author" placeholder="وديان نجران" /></label>
+              <label>الوسوم <small>مفصولة بفاصلة</small><input name="tags" placeholder="مقاولات، بناء، تصميم" /></label>
+              <label>الحالة<select name="published"><option value="false">مسودة</option><option value="true">منشور</option></select></label>
+              <label class="check post-featured"><input type="checkbox" name="featured" /> مقال رائج (يظهر في الأعلى)</label>
+            </div>
+          </fieldset>
+
+          <fieldset class="editor-section">
+            <legend>صورة الغلاف</legend>
+            <div class="form-grid">
+              <label class="file-field">صورة الغلاف (عربي)<input id="postCover" type="file" accept="image/jpeg,image/png,image/webp" /></label>
+              <label class="file-field">صورة الغلاف (English) — اختيارية<input id="postCoverEn" type="file" accept="image/jpeg,image/png,image/webp" /></label>
+              <label>وصف صورة الغلاف (Alt)<input name="coverAlt" maxlength="180" /></label>
+              <label>وصف الصورة (English)<input name="coverAltEn" maxlength="180" /></label>
+            </div>
+            <div class="cover-preview-grid"><img id="postCoverPreview" alt="معاينة الغلاف العربي" hidden /><img id="postCoverPreviewEn" alt="English cover preview" hidden /></div>
+            <p class="muted-copy">ارفع JPG أو PNG أو WebP. تُحفظ الصور مع المقال وتظهر في بطاقات المدونة ومشاركة الروابط.</p>
+          </fieldset>
+
+          <fieldset class="editor-section">
+            <legend>SEO</legend>
+            <p class="muted-copy">العناوين والوصف تظهر في Google ومشاركات السوشيال ميديا. اترك الحقول فارغة لاستخدام العنوان والمقتطف تلقائياً.</p>
+            <div class="form-grid">
+              <label>Meta Title <small><span data-count="metaTitle">0</span>/60</small><input name="metaTitle" maxlength="60" /></label>
+              <label>Meta Description <small><span data-count="metaDescription">0</span>/160</small><textarea name="metaDescription" maxlength="160" rows="2"></textarea></label>
+              <label>Meta Title (English) <small><span data-count="metaTitleEn">0</span>/60</small><input name="metaTitleEn" maxlength="60" dir="ltr" /></label>
+              <label>Meta Description (English) <small><span data-count="metaDescriptionEn">0</span>/160</small><textarea name="metaDescriptionEn" maxlength="160" rows="2" dir="ltr"></textarea></label>
+            </div>
+            <p class="search-preview" id="postSearchPreview">wodyannajran.com › blog › slug | وديان نجران</p>
+            <p class="search-preview search-preview--ltr" id="postSearchPreviewEn" dir="ltr">wodyannajran.com › en › blog › slug | Wodyan Najran</p>
+          </fieldset>
+
+          <div class="form-actions">
+            <button type="submit" name="saveAction" value="save">حفظ المقال</button>
+            <button type="submit" name="saveAction" value="publish" class="dark-btn">حفظ ونشر</button>
+          </div>
+          <p class="note" id="postNote" role="status"></p>
+        </form>
+      </section>
+
+    </div>
+  </div>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+  <script src="/js/firebase-config.js"></script>
+  <script src="js/admin.js?v=blog1"></script>
+</body>
+</html>

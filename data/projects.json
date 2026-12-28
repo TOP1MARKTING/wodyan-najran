@@ -1,0 +1,311 @@
+[
+  {
+    "id": "project-1",
+    "title": "مشروع 1",
+    "summary": "عمارة سكنية تجارية: محلات بالدور الأرضي، وأدوار علوية بهيكل خرساني وواجهة طوب.",
+    "cardSummary": "عمارة سكنية تجارية — هيكل وواجهة طوب",
+    "cover": "assets/photos/project-1/01-front.jpg",
+    "facts": [
+      "هيكل خرساني وواجهة طوب بأحزمة متموجة",
+      "محلات تجارية بأبواب رول في الدور الأرضي",
+      "مدخل ببوابة حديد مزخرفة",
+      "تنفيذ: م. حسام خليل — وديان نجران"
+    ],
+    "images": [
+      {
+        "src": "assets/photos/project-1/01-front.jpg",
+        "alt": "مشروع 1 — واجهة العمارة من الأمام"
+      },
+      {
+        "src": "assets/photos/project-1/04-close.jpg",
+        "alt": "مشروع 1 — الواجهة عن قرب"
+      },
+      {
+        "src": "assets/photos/project-1/02-angle.jpg",
+        "alt": "مشروع 1 — الواجهة والمدخل"
+      },
+      {
+        "src": "assets/photos/project-1/03-side.jpg",
+        "alt": "مشروع 1 — الجانب والشرفات"
+      }
+    ]
+  },
+  {
+    "id": "project-2",
+    "title": "مشروع 2",
+    "summary": "أساسات خرسانية: قواعد وسملات وكمرات، مع حديد تسليح ظاهر للأعمدة.",
+    "cardSummary": "أساسات خرسانية — قواعد وسملات وكمرات",
+    "cover": "assets/photos/project-2/01-site.jpg",
+    "facts": [
+      "صب قواعد وسملات خرسانية",
+      "كمرات رابطة بين القواعد",
+      "أشاير حديد للأعمدة فوق الأساسات",
+      "تنفيذ: م. حسام خليل — وديان نجران"
+    ],
+    "images": [
+      {
+        "src": "assets/photos/project-2/01-site.jpg",
+        "alt": "مشروع 2 — موقع الأساسات الخرسانية"
+      },
+      {
+        "src": "assets/photos/project-2/02-grid.jpg",
+        "alt": "مشروع 2 — شبكة القواعد والسملات"
+      },
+      {
+        "src": "assets/photos/project-2/03-beams.jpg",
+        "alt": "مشروع 2 — الكمرات وحديد الأعمدة"
+      },
+      {
+        "src": "assets/photos/project-2/04-rebar.jpg",
+        "alt": "مشروع 2 — تسليح الأعمدة فوق الأساسات"
+      },
+      {
+        "src": "assets/photos/project-2/05-detail.jpg",
+        "alt": "مشروع 2 — تفاصيل صب الخرسانة"
+      }
+    ]
+  },
+  {
+    "id": "project-3",
+    "title": "مشروع 3",
+    "summary": "عمارة سكنية متعددة الأدوار: لبشة خرسانية، هيكل ببلاطات منحنية، وواجهة طوب بشرفات.",
+    "cardSummary": "عمارة سكنية — لبشة وهيكل وواجهة طوب",
+    "cover": "assets/photos/project-3/01-facade.jpg",
+    "facts": [
+      "تسليح وصب لبشة خرسانية",
+      "هيكل خرساني ببلاطات وشرفات منحنية",
+      "واجهة طوب وأعمدة خرسانية ظاهرة",
+      "تنفيذ: م. حسام خليل — وديان نجران"
+    ],
+    "images": [
+      {
+        "src": "assets/photos/project-3/01-facade.jpg",
+        "alt": "مشروع 3 — واجهة العمارة من الطوب"
+      },
+      {
+        "src": "assets/photos/project-3/02-front.jpg",
+        "alt": "مشروع 3 — الواجهة الأمامية"
+      },
+      {
+        "src": "assets/photos/project-3/03-balconies.jpg",
+        "alt": "مشروع 3 — الشرفات المنحنية"
+      },
+      {
+        "src": "assets/photos/project-3/04-skeleton.jpg",
+        "alt": "مشروع 3 — الهيكل الخرساني"
+      },
+      {
+        "src": "assets/photos/project-3/05-frame.jpg",
+        "alt": "مشروع 3 — الأعمدة والبلاطات المنحنية"
+      },
+      {
+        "src": "assets/photos/project-3/06-raft.jpg",
+        "alt": "مشروع 3 — تسليح اللبشة"
+      },
+      {
+        "src": "assets/photos/project-3/07-rebar.jpg",
+        "alt": "مشروع 3 — شبكة حديد الأساسات"
+      },
+      {
+        "src": "assets/photos/project-3/08-pour.jpg",
+        "alt": "مشروع 3 — صب خرسانة اللبشة"
+      },
+      {
+        "src": "assets/photos/project-3/09-mixers.jpg",
+        "alt": "مشروع 3 — خلاطات الصب في الموقع"
+      },
+      {
+        "src": "assets/photos/project-3/10-chute.jpg",
+        "alt": "مشروع 3 — صب الخرسانة من الخلاطة"
+      }
+    ]
+  },
+  {
+    "id": "project-4",
+    "title": "مشروع 4",
+    "summary": "لبشة خرسانية ثم هيكل: تسليح وصب اللبشة، شدات الأعمدة والسقف، وتطبيق الخشب مع السلم.",
+    "cardSummary": "لبشة وهيكل — أعمدة وشدات سقف وسلم",
+    "cover": "assets/photos/project-4/01-site.jpg",
+    "facts": [
+      "خرسانة عادية وتسليح وصب اللبشة",
+      "شدات الأعمدة وأشاير الحديد للدور التالي",
+      "شدات السقف وتطبيق الخشب والسلم",
+      "تنفيذ: م. حسام خليل — وديان نجران"
+    ],
+    "images": [
+      {
+        "src": "assets/photos/project-4/01-site.jpg",
+        "alt": "مشروع 4 — موقع اللبشة الخرسانية"
+      },
+      {
+        "src": "assets/photos/project-4/02-layout.jpg",
+        "alt": "مشروع 4 — الخرسانة العادية وتخطيط المحاور"
+      },
+      {
+        "src": "assets/photos/project-4/03-rebar.jpg",
+        "alt": "مشروع 4 — تسليح شبكة اللبشة"
+      },
+      {
+        "src": "assets/photos/project-4/04-mesh.jpg",
+        "alt": "مشروع 4 — حديد اللبشة والشدات الجانبية"
+      },
+      {
+        "src": "assets/photos/project-4/05-workers.jpg",
+        "alt": "مشروع 4 — مراجعة التسليح قبل الصب"
+      },
+      {
+        "src": "assets/photos/project-4/06-pour.jpg",
+        "alt": "مشروع 4 — صب خرسانة اللبشة"
+      },
+      {
+        "src": "assets/photos/project-4/07-crew.jpg",
+        "alt": "مشروع 4 — فريق الصب وأشاير الأعمدة"
+      },
+      {
+        "src": "assets/photos/project-4/08-angle.jpg",
+        "alt": "مشروع 4 — صب اللبشة من زاوية الموقع"
+      },
+      {
+        "src": "assets/photos/project-4/09-slab.jpg",
+        "alt": "مشروع 4 — تقدم صب الخرسانة"
+      },
+      {
+        "src": "assets/photos/project-4/10-mixers.jpg",
+        "alt": "مشروع 4 — خلاطات الصب في الموقع"
+      },
+      {
+        "src": "assets/photos/project-4/11-columns.jpg",
+        "alt": "مشروع 4 — شدات الأعمدة فوق اللبشة"
+      },
+      {
+        "src": "assets/photos/project-4/12-shores.jpg",
+        "alt": "مشروع 4 — الأعمدة وشدات السقف الخشبية"
+      },
+      {
+        "src": "assets/photos/project-4/13-deck.jpg",
+        "alt": "مشروع 4 — تطبيق خشب البلاطة وفتحات السلم"
+      },
+      {
+        "src": "assets/photos/project-4/14-stair-form.jpg",
+        "alt": "مشروع 4 — شدات السلم وتسليحه"
+      },
+      {
+        "src": "assets/photos/project-4/15-cages.jpg",
+        "alt": "مشروع 4 — أشاير الأعمدة فوق تطبيق البلاطة"
+      },
+      {
+        "src": "assets/photos/project-4/16-stairs.jpg",
+        "alt": "مشروع 4 — السلم والبلاطة بعد الصب"
+      }
+    ]
+  },
+  {
+    "id": "project-5",
+    "title": "مشروع 5",
+    "cardSummary": "عمارة متعددة الأدوار — هيكل وواجهة طوب",
+    "cover": "assets/photos/project-5/01-site.jpg",
+    "facts": [
+      "هيكل خرساني وأدوار سكنية متعددة",
+      "واجهة طوب أثناء التنفيذ",
+      "تصور الواجهة: زجاج وشرفات وإضاءة",
+      "تنفيذ: م. حسام خليل — وديان نجران"
+    ],
+    "images": [
+      {
+        "src": "assets/photos/project-5/01-site.jpg",
+        "alt": "مشروع 5 — الواجهة أثناء التنفيذ"
+      },
+      {
+        "src": "assets/photos/project-5/02-facade.jpg",
+        "alt": "مشروع 5 — تصور الواجهة بعد التشطيب"
+      }
+    ],
+    "summary": "عمارة متعددة الأدوار: هيكل خرساني وواجهة طوب، مع تصور للواجهة بعد التشطيب بزجاج وشرفات."
+  },
+  {
+    "id": "project-6",
+    "title": "مشروع 6",
+    "cardSummary": "عمارة متعددة الأدوار — هيكل وشرفات منحنية",
+    "cover": "assets/photos/project-6/01-site.jpg",
+    "facts": [
+      "هيكل خرساني وأعمدة بأقواس في الواجهة",
+      "شرفات منحنية كابولية بين الأدوار",
+      "واجهة طوب وسلم مدخل عريض",
+      "تنفيذ: م. حسام خليل — وديان نجران"
+    ],
+    "images": [
+      {
+        "src": "assets/photos/project-6/01-site.jpg",
+        "alt": "مشروع 6 — المبنى أثناء التنفيذ"
+      },
+      {
+        "src": "assets/photos/project-6/02-front.jpg",
+        "alt": "مشروع 6 — الواجهة الأمامية والأعمدة"
+      },
+      {
+        "src": "assets/photos/project-6/03-facade.jpg",
+        "alt": "مشروع 6 — الواجهة والشرفات المنحنية"
+      },
+      {
+        "src": "assets/photos/project-6/04-corner.jpg",
+        "alt": "مشروع 6 — الجانب وواجهة الطوب"
+      },
+      {
+        "src": "assets/photos/project-6/05-balcony.jpg",
+        "alt": "مشروع 6 — الشرفة المنحنية وشدات السقف"
+      }
+    ],
+    "summary": "عمارة متعددة الأدوار: هيكل خرساني بأعمدة وشرفات منحنية، وواجهة طوب، مع شدات خشبية للسقف العلوي."
+  },
+  {
+    "id": "project-7",
+    "title": "مشروع 7",
+    "cardSummary": "عمارة متعددة الأدوار — واجهة طوب وشرفات منحنية",
+    "cover": "assets/photos/project-7/01-front.jpg",
+    "facts": [
+      "واجهة طوب ومدخل بباب مزخرف",
+      "شرفات منحنية وشدات خشبية للسقف",
+      "تسليح بلاطة السقف ومراجعة الحديد",
+      "تنفيذ: م. حسام خليل — وديان نجران"
+    ],
+    "images": [
+      {
+        "src": "assets/photos/project-7/01-front.jpg",
+        "alt": "مشروع 7 — الواجهة الأمامية"
+      },
+      {
+        "src": "assets/photos/project-7/02-facade.jpg",
+        "alt": "مشروع 7 — الواجهة والشرفات المنحنية"
+      },
+      {
+        "src": "assets/photos/project-7/03-entry.jpg",
+        "alt": "مشروع 7 — المدخل والسلم"
+      },
+      {
+        "src": "assets/photos/project-7/04-angle.jpg",
+        "alt": "مشروع 7 — الواجهة من الزاوية"
+      },
+      {
+        "src": "assets/photos/project-7/05-side.jpg",
+        "alt": "مشروع 7 — الجانب والشرفات"
+      },
+      {
+        "src": "assets/photos/project-7/06-balcony.jpg",
+        "alt": "مشروع 7 — الشرفة المنحنية وشدات السقف"
+      },
+      {
+        "src": "assets/photos/project-7/07-rebar.jpg",
+        "alt": "مشروع 7 — تسليح بلاطة السقف"
+      },
+      {
+        "src": "assets/photos/project-7/08-slab.jpg",
+        "alt": "مشروع 7 — شبكة حديد السقف"
+      },
+      {
+        "src": "assets/photos/project-7/09-crew.jpg",
+        "alt": "مشروع 7 — مراجعة التسليح قبل الصب"
+      }
+    ],
+    "summary": "عمارة متعددة الأدوار: واجهة طوب بمدخل مقوس، شرفات منحنية، وتسليح بلاطة السقف قبل الصب."
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "canonicalBaseUrl": "",
+  "forceHttps": false,
+  "siteName": "وديان نجران",
+  "defaultDescription": "وديان نجران — مقاولات عامة، توريدات عمومية، استشارات هندسية، وتطوير عقاري. نبني بثقة... نشيد المستقبل.",
+  "defaultOgImage": "assets/photos/facade.jpg",
+  "googleSiteVerification": "",
+  "robots": {
+    "allowPublic": true,
+    "disallowAdmin": true,
+    "extraDisallow": []
+  },
+  "sitemap": {
+    "enabled": true,
+    "includeImages": true,
+    "includeCategories": true
+  },
+  "schema": {
+    "enabled": true,
+    "breadcrumb": true,
+    "organization": true
+  },
+  "canonical": {
+    "useCleanArticleUrls": true,
+    "homepagePath": "/"
+  }
+}

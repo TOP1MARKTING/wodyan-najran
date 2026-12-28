@@ -1,0 +1,45 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isAdmin() {
+      return request.auth != null
+        && request.auth.token.email == "hossam@admin.com";
+    }
+
+    match /wodyan_projects/{docId} {
+      allow read, write: if isAdmin();
+    }
+
+    match /wodyan_posts/{docId} {
+      allow read, write: if isAdmin();
+    }
+
+    match /wodyan_pages/{docId} {
+      allow read, write: if isAdmin();
+    }
+
+    match /wodyan_testimonials/{docId} {
+      allow read, write: if isAdmin();
+    }
+
+    match /wodyan_settings/{docId} {
+      allow read, write: if isAdmin();
+    }
+
+    match /wodyan_media/{docId} {
+      allow read: if isAdmin();
+      allow create, update: if isAdmin()
+        && request.resource.data.keys().hasOnly(["contentType", "dataUrl", "createdAt"])
+        && request.resource.data.contentType == "image/jpeg"
+        && request.resource.data.dataUrl is string
+        && request.resource.data.dataUrl.size() < 900000
+        && request.resource.data.createdAt is string;
+      allow delete: if isAdmin();
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
